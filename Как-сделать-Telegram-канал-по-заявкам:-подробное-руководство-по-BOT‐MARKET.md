@@ -1,6 +1,6 @@
 # Как сделать Telegram канал по заявкам: подробное руководство по BOT-MARKET
 
-![izobrazenie-2025-11-12-141955526.png](https://postimg.cc/mzzVrzSw)
+![izobrazenie-2025-11-12-141955526.png](https://i.postimg.cc/cHTzXfgV/izobrazenie-2025-11-12-141955526.png)
 
 Создать Telegram-канал, куда пользователи могут подавать заявки на вступление, теперь можно без программирования и сложных настроек. Всё, что нужно, — это подключить бота автоприёма заявок. Он автоматически принимает или отклоняет запросы на вступление и экономит время администраторов. Ниже представлена пошаговая инструкция, как сделать Telegram канал по заявкам с помощью конструктора ботов [BOT-MARKET](https://bot-market.com/join_request_basic/ru?utm_source=github&utm_medium=social&utm_campaign=basic_join&utm_term=rek&utm_content=seo) и какие преимущества даёт этот способ.
 
