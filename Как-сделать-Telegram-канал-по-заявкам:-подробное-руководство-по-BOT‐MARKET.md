@@ -27,13 +27,13 @@
 
 * После создания скопируйте выданный API-токен — он понадобится для подключения
 
-![izobrazenie-2025-11-12-141039007.png](https://postimg.cc/4KKNnWkC)
+![izobrazenie-2025-11-12-141039007.png](https://i.postimg.cc/wB2tfrwB/izobrazenie-2025-11-12-141039007.png)
 
 ### Создание бота для приёма заявок
 
 Теперь перейдите на сайт [BOT-MARKET](https://bot-market.com/join_request_basic/ru?utm_source=github&utm_medium=social&utm_campaign=basic_join&utm_term=rek&utm_content=seo) и войдите через Telegram — это быстрее, чем создавать отдельный логин и пароль.
 
-![izobrazenie-2025-11-12-141205658.png](https://postimg.cc/rRqdP7zc) 
+![izobrazenie-2025-11-12-141205658.png](https://i.postimg.cc/brtQshhG/izobrazenie-2025-11-12-141205658.png) 
 
 Чтобы сделать Telegram канал по заявкам, можно выбрать готовый шаблон или создать бота с нуля. Среди доступных вариантов:
 
@@ -51,7 +51,7 @@
 
 **Готово! Ваш бот для обработки заявок создан.**
 
-![izobrazenie-2025-11-12-141310907.png](https://postimg.cc/CzQ1GRG2)
+![izobrazenie-2025-11-12-141310907.png](https://i.postimg.cc/NjgHwT5Q/izobrazenie-2025-11-12-141310907.png)
 
 ### Настройка обработки заявок новых участников
 
@@ -59,7 +59,7 @@
 
 * Добавьте его в Telegram-канал с правами администратора
 
-![izobrazenie-2025-11-12-141342713.png](https://postimg.cc/BtZQRTMJ)
+![izobrazenie-2025-11-12-141342713.png](https://i.postimg.cc/y6cggnR3/izobrazenie-2025-11-12-141342713.png)
 
 * Разрешите управление участниками и заявками
 
@@ -69,7 +69,7 @@
 
 * Настроить игнорирование или отклонение заявок
 
-![izobrazenie-2025-11-12-141400588.png](https://postimg.cc/rKKywqBB)
+![izobrazenie-2025-11-12-141400588.png](https://i.postimg.cc/wTk1Fv0j/izobrazenie-2025-11-12-141400588.png)
 
 * Добавить приветственное сообщение
 
@@ -83,7 +83,7 @@
 
 * Отправлять приветствия и напоминания — вы можете редактировать тексты и логику сообщений в удобном конструкторе
 
-![izobrazenie-2025-11-12-141422067.png](https://postimg.cc/5Xzx8nNh)
+![izobrazenie-2025-11-12-141422067.png](https://i.postimg.cc/pLGpbSNL/izobrazenie-2025-11-12-141422067.png)
 
 * Делать рассылки — информационные или рекламные
 
